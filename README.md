@@ -1,6 +1,6 @@
 # Hola, soy Jesús Mendoza 👋
 
-**Ingeniero de Software · Desarrollo web y diseño UX/UI · Coatzacoalcos, México**
+**Ingeniero de Software · Desarrollo web y diseño UX/UI · México**
 
 Construyo sitios y herramientas web claros, rápidos y fáciles de usar, cuidando tanto el código como la experiencia de quien los usa. Trabajo con proceso: requisitos, prototipo, código versionado y entregas por etapas.
 
@@ -37,7 +37,3 @@ Mi sitio personal como ejercicio completo de ingeniería de software: requisitos
 ![Estadísticas de Jesús](https://github-readme-stats.vercel.app/api?username=jesucaa&show_icons=true&theme=github_dark&hide_border=true)
 ![Racha de contribuciones](https://streak-stats.demolab.com?user=jesucaa&theme=github-dark&hide_border=true)
 ![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=jesucaa&theme=github_dark&hide_border=true&layout=compact)
-
----
-
-*¿Tienes un proyecto web en mente? Escríbeme por [LinkedIn](https://www.linkedin.com/in/jesus-mendoza-mendoza/) o revisa mi [portafolio](https://jesucaa.github.io/mi-portafolio-web/).*
