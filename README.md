@@ -1,20 +1,12 @@
 # Hola, soy Jesús Mendoza 👋
 
-**Ingeniero de Software · Desarrollo web y diseño UX/UI · México**
+**Ingeniero de Software · Desarrollo web y diseño UX/UI**
 
-Construyo sitios y herramientas web claros, rápidos y fáciles de usar, cuidando tanto el código como la experiencia de quien los usa. Trabajo con proceso: requisitos, prototipo, código versionado y entregas por etapas.
+Desarrollo sitios web, herramientas de automatización e interfaces gráficas de usuario intuitivas.
 
 [![Portafolio](https://img.shields.io/badge/Ver_mi_portafolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jesucaa.github.io/mi-portafolio-web/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jesus-mendoza-mendoza/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_jesucaa/)
-
-## Proyectos destacados
-
-### [Social Audit](https://github.com/jesucaa/social-audit)
-Herramienta local en Node.js y Playwright para detectar quién no te sigue de vuelta en Instagram y dejar de seguir cuentas desde tu propia sesión, con interfaz gráfica, simulación previa y tandas con descansos para cuidar tu cuenta. Documentada en español, con pruebas automáticas y releases versionadas. **v1.1.0**
-
-### [Mi portafolio web](https://github.com/jesucaa/mi-portafolio-web)
-Mi sitio personal como ejercicio completo de ingeniería de software: requisitos escritos, PRD, prototipo y código, con ramas, pull requests y releases. La v2 está en construcción siguiendo ese proceso.
 
 ## Stack
 
