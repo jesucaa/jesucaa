@@ -1,6 +1,6 @@
 # Hola, soy Jesús Mendoza 👋
 
-**Ingeniero de Software · Desarrollo web y diseño UX/UI**
+**Ingeniero de Software**
 
 Desarrollo sitios web, herramientas de automatización e interfaces gráficas de usuario intuitivas.
 
