@@ -26,6 +26,6 @@ Desarrollo sitios web, herramientas de automatización e interfaces gráficas de
 
 ## Actividad en GitHub
 
-![Estadísticas de Jesús](https://github-readme-stats.vercel.app/api?username=jesucaa&show_icons=true&theme=github_dark&hide_border=true)
+![Estadísticas de Jesús](https://github-stats-extended-jesuca.vercel.app/api?username=jesucaa&show_icons=true&theme=github_dark&hide_border=true)
 ![Racha de contribuciones](https://streak-stats.demolab.com?user=jesucaa&theme=github-dark&hide_border=true)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=jesucaa&theme=github_dark&hide_border=true&layout=compact)
+![Lenguajes más usados](https://github-stats-extended-jesuca.vercel.app/api/top-langs/?username=jesucaa&theme=github_dark&hide_border=true&layout=compact)
