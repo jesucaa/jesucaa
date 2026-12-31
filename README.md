@@ -22,7 +22,7 @@ Desarrollo sitios web, herramientas de automatización e interfaces gráficas de
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 
-**Aprendiendo:** Laravel · Bootstrap · Python
+**Aprendiendo:** Python
 
 ## Actividad en GitHub
 
