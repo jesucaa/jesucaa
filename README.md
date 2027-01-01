@@ -2,7 +2,7 @@
 
 **Ingeniero de Software**
 
-Desarrollo sitios web, herramientas de automatización e interfaces gráficas de usuario intuitivas.
+Desarrollo sitios web (landing page, dashboard, blog), herramientas de automatización e interfaces gráficas de usuario.
 
 [![Portafolio](https://img.shields.io/badge/Ver_mi_portafolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jesucaa.github.io/mi-portafolio-web/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jesus-mendoza-mendoza/)
